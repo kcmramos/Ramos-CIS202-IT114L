@@ -36,11 +36,12 @@ function initWelcomeMessage() {
 
 function initThemeToggle() {
     const themeButton = document.getElementById("theme-toggle");
-    const themeLabel = document.getElementById("theme-label");
 
-    if (!themeButton || !themeLabel) {
+    if (!themeButton) {
         return;
     }
+
+    const themeLabel = document.getElementById("theme-label") || themeButton;
 
     let savedTheme = "dark";
     try {
