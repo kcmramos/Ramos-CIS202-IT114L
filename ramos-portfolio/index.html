@@ -1,180 +1,380 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kian Carlo Ramos - Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <script src="script.js"></script>
-</body>
-</html>
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-</nav>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <div class="sidebar-photo-frame">
+                    <img src="ramos-picture.jpeg"
+                         alt="Profile picture of Kian Carlo Ramos"
+                         class="profile-img">
+                </div>
+                <div class="sidebar-identity">
+                    <span class="brand-mark">K. RAMOS</span>
+                    <span class="brand-sub">CS &middot; MMCL &middot; 2026</span>
+                </div>
+            </div>
 
-<section id="home">
-    <h1>Kian Carlo Ramos</h1>
+            <nav class="side-nav" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link active">
+                    <span class="nav-index">01</span>
+                    <span class="nav-label">Home</span>
+                </a>
+                <a href="#about" class="nav-link">
+                    <span class="nav-index">02</span>
+                    <span class="nav-label">About</span>
+                </a>
+                <a href="#skills" class="nav-link">
+                    <span class="nav-index">03</span>
+                    <span class="nav-label">Skills</span>
+                </a>
+                <a href="#projects" class="nav-link">
+                    <span class="nav-index">04</span>
+                    <span class="nav-label">Projects</span>
+                </a>
+                <a href="#experience" class="nav-link">
+                    <span class="nav-index">05</span>
+                    <span class="nav-label">Experience</span>
+                </a>
+                <a href="#certifications" class="nav-link">
+                    <span class="nav-index">06</span>
+                    <span class="nav-label">Certifications</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <span class="nav-index">07</span>
+                    <span class="nav-label">Contact</span>
+                </a>
+            </nav>
 
-<h2>Computer Science Student</h2>
- 
-<p>
-    Hello! I am an aspiring software developer
-    passionate about technology, programming,
-    and creating solutions to real-world problems.
-</p>
- 
-<img src="D:\ramos-picture.jpeg"
-     alt="Profile picture of Kian Carlo Ramos"
-     height="200">
-</section>
+            <div class="sidebar-footer">
+                <button id="theme-toggle" class="theme-btn" type="button" aria-pressed="false">
+                    <span class="theme-indicator" aria-hidden="true"></span>
+                    <span id="theme-label">Light Mode</span>
+                </button>
+                <div class="status-line">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span>AVAILABLE FOR COLLAB</span>
+                </div>
+            </div>
+        </aside>
 
-<section id="about">
-    <h2>About Me</h2>
- 
-<p>
-    I am currently pursuing a degree in Computer Science.
-    I enjoy learning web development technologies and plan to build
-    a website for tracking my gym progress built with advanced statistic analysis tools.
-</p>
+        <div class="stage">
+            <div id="welcome-banner" class="welcome-strip" role="status">
+                <div class="welcome-content">
+                    <span class="welcome-dot" aria-hidden="true"></span>
+                    <p id="welcome-message">Welcome to Kian Carlo Ramos's portfolio.</p>
+                </div>
+                <button id="close-welcome" class="banner-close" type="button" aria-label="Dismiss welcome message">
+                    &times;
+                </button>
+            </div>
 
-<h3>Education</h3>
-<ul>
-    <li>BS Computer Science - Mapua Malayan Colleges Laguna</li>
-    <li>Senior High School - University of Perpetual Help System DALTA - Calamba Campus</li>
-    <li>Junior High School - St. Vincent College of Cabuyao</li>
-</ul>
- 
-<h3>Personal Interests</h3>
-<ul>
-    <li>Programming</li>
-    <li>Playing video games</li>
-    <li>Reading manga, manhwa & novels</li>
-    <li>Working out & going to the gym</li>
-</ul>
-</section>
+            <main>
+                <section id="home" class="band hero-band">
+                    <div class="hero-top-meta">
+                        <span class="section-tag">01 // PROFILE</span>
+                        <span class="meta-divider"></span>
+                        <span class="section-tag">PORTFOLIO EDITION 2026</span>
+                    </div>
 
-<section id="skills">
-    <h2>Technical Skills</h2>
- 
-<h3>Programming Languages</h3>
-<ul>
-    <li>Python</li>
-    <li>C++</li>
-    <li>C#</li>
-</ul>
- 
-<h3>Web Development</h3>
-<ul>
-    <li>HTML</li>
-    <li>CSS</li>
-    <li>JavaScript</li>
-</ul>
-</section>
+                    <div class="hero-grid">
+                        <div class="hero-main">
+                            <h1 class="display-title">
+                                KIAN CARLO
+                                <span class="title-accent">RAMOS</span>
+                            </h1>
+                            <h2 class="hero-role">Computer Science Student</h2>
+                            <p class="hero-lead">
+                                Hello! I am an aspiring software developer
+                                passionate about technology, programming,
+                                and creating solutions to real-world problems.
+                            </p>
+                        </div>
 
-<section id="projects">
-    <h2>My Projects</h2>
- 
-<h3>Kingdom 64 (2025)</h3>
- 
-<p>
-    A turn-based chess RPG set in medieval times.
-</p>
- 
-<p>Technologies Used:</p>
-<ul>
-    <li>Python</li>
-</ul>
- 
-<a href="https://github.com/yourusername/project">
-    View Project
-</a>
+                        <div class="telemetry-panel" id="dynamic-box">
+                            <div class="telemetry-head">
+                                <span class="telemetry-label">FOCUS READOUT</span>
+                                <span id="dynamic-counter" class="telemetry-counter">01 / 04</span>
+                            </div>
 
-<h3>Ming Ming and the Three Pages (2026)</h3>
+                            <div class="segment-bar" id="segment-bar" aria-hidden="true">
+                                <span class="segment active"></span>
+                                <span class="segment"></span>
+                                <span class="segment"></span>
+                                <span class="segment"></span>
+                            </div>
 
-<p>
-    The game concept follows that of Bookworm Adventures, where the player embodies a
-worm that loves books, and fights through a series of opponents through turn-based combat.
-Damage is dealt to an enemy when the player successfully forms a word from the given set of
-letters inside the 4x4 grid in the middle of the screen. Common words deal less damage, while
-longer or more complex words have a chance to deal critical or heavy damage. The enemy deals
-damage through random status-based attacks. The player may also be given an array of items that
-can strengthen, heal, and fortify their “bookworm”.
-</p>
+                            <p id="dynamic-text" class="telemetry-text">
+                                Currently building a gym progress tracker powered by statistical analysis tools.
+                            </p>
 
-<p>Technologies Used:</p>
-<ul>
-    <li>C#</li>
-</ul>
+                            <button id="next-highlight-btn" class="action-btn" type="button">
+                                Next Highlight &rarr;
+                            </button>
+                        </div>
+                    </div>
+                </section>
 
-<a href="https://github.com/AlienAuthor2054/Ming-Ming-and-the-Three-Pages.git">
-    View Project
-</a>
-</section>
+                <section id="about" class="band">
+                    <div class="band-header">
+                        <div>
+                            <span class="section-tag">02 // BACKGROUND</span>
+                            <h2>About Me</h2>
+                        </div>
+                        <button class="toggle-btn"
+                                type="button"
+                                data-target="about-details"
+                                data-hide-label="Hide Details"
+                                data-show-label="Show Details"
+                                aria-expanded="true">
+                            Hide Details
+                        </button>
+                    </div>
 
-<section id="experience">
-    <h2>Experience and Achievements</h2>
- 
-<h3>Academic Achievements</h3>
-<ul>
-    <li>Consistent Academic Awardee</li>
-    <li>Dean's List Awardee</li>
-    <li>President's List Awardee</li>
-</ul>
- 
-<h3>Organizations</h3>
-<ul>
-    <li>Member - Junior Philippine Computer Society</li>
-</ul>
-</section>
+                    <p class="about-lead">
+                        I am currently pursuing a degree in Computer Science.
+                        I enjoy learning web development technologies and plan to build
+                        a website for tracking my gym progress built with advanced statistic analysis tools.
+                    </p>
 
-<section id="certifications">
-    <h2>Certifications and Training</h2>
- 
-<h3>Google AI Essentials Specialization</h3>
- 
-<p>Issued by: Google (Coursera)</p>
-<p>Year: 2025</p>
- 
-<a href="https://www.coursera.org/account/accomplishments/specialization/6LM5B71344PV">
-    View Certificate
-</a>
+                    <div id="about-details" class="collapsible-content">
+                        <div class="split-spec-grid">
+                            <div class="spec-column">
+                                <h3>Education</h3>
+                                <ul class="timeline-list">
+                                    <li>BS Computer Science - Mapua Malayan Colleges Laguna</li>
+                                    <li>Senior High School - University of Perpetual Help System DALTA - Calamba Campus</li>
+                                    <li>Junior High School - St. Vincent College of Cabuyao</li>
+                                </ul>
+                            </div>
 
-<h3>C++: Data Structures and Algorithms Specialization</h3>
+                            <div class="spec-column">
+                                <h3>Personal Interests</h3>
+                                <ul class="interest-grid">
+                                    <li>Programming</li>
+                                    <li>Playing video games</li>
+                                    <li>Reading manga, manhwa &amp; novels</li>
+                                    <li>Working out &amp; going to the gym</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
 
-<p>Issued by: Codio (Coursera)</p>
-<p>Year: 2026</p>
- 
-<a href="https://www.coursera.org/account/accomplishments/specialization/OMFFHCXF93B2">
-    View Certificate
-</a>
-</section>
+                <section id="skills" class="band">
+                    <div class="band-header">
+                        <div>
+                            <span class="section-tag">03 // STACK</span>
+                            <h2>Technical Skills</h2>
+                        </div>
+                    </div>
 
-<section id="contact">
-    <h2>Contact Me</h2>
- 
-<p>
-    Email:
-    <a href="mailto:2025kcmramos@live.mcl.edu.ph">
-        2025kcmramos@live.mcl.edu.ph
-    </a>
-</p>
- 
-<p>
-    GitHub:
-    <a href="https://github.com/kcmramos">
-        Visit My GitHub
-    </a>
-</p>
-</section>
+                    <div class="matrix-rows">
+                        <div class="matrix-row">
+                            <div class="matrix-key">
+                                <span class="matrix-index">A</span>
+                                <h3>Programming Languages</h3>
+                            </div>
+                            <ul class="tech-blocks">
+                                <li>Python</li>
+                                <li>C++</li>
+                                <li>C#</li>
+                            </ul>
+                        </div>
 
+                        <div class="matrix-row">
+                            <div class="matrix-key">
+                                <span class="matrix-index">B</span>
+                                <h3>Web Development</h3>
+                            </div>
+                            <ul class="tech-blocks">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
 
-<footer>
-    <p>&copy; 2026 Kian Carlo Ramos. All Rights Reserved.</p>
-</footer>
+                <section id="projects" class="band">
+                    <div class="band-header">
+                        <div>
+                            <span class="section-tag">04 // BUILDS</span>
+                            <h2>My Projects</h2>
+                        </div>
+                    </div>
 
+                    <div class="project-deck">
+                        <article class="project-item">
+                            <div class="project-topbar">
+                                <div class="project-title-group">
+                                    <span class="project-num">01</span>
+                                    <div>
+                                        <h3>Kingdom 64 (2025)</h3>
+                                        <span class="project-sub">Turn-Based Strategy RPG</span>
+                                    </div>
+                                </div>
+                                <button class="toggle-btn"
+                                        type="button"
+                                        data-target="project-kingdom64"
+                                        data-hide-label="Hide Specs"
+                                        data-show-label="Show Specs"
+                                        aria-expanded="true">
+                                    Hide Specs
+                                </button>
+                            </div>
+
+                            <div id="project-kingdom64" class="collapsible-content project-body">
+                                <p>
+                                    A turn-based chess RPG set in medieval times.
+                                </p>
+                                <div class="tech-inline">
+                                    <span class="meta-label">Technologies Used:</span>
+                                    <ul class="tech-tags">
+                                        <li>Python</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/yourusername/project" class="btn-link" target="_blank" rel="noopener noreferrer">
+                                    View Project &#8599;
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-item">
+                            <div class="project-topbar">
+                                <div class="project-title-group">
+                                    <span class="project-num">02</span>
+                                    <div>
+                                        <h3>Ming Ming and the Three Pages (2026)</h3>
+                                        <span class="project-sub">Word-Grid Combat Game</span>
+                                    </div>
+                                </div>
+                                <button class="toggle-btn"
+                                        type="button"
+                                        data-target="project-mingming"
+                                        data-hide-label="Hide Specs"
+                                        data-show-label="Show Specs"
+                                        aria-expanded="true">
+                                    Hide Specs
+                                </button>
+                            </div>
+
+                            <div id="project-mingming" class="collapsible-content project-body">
+                                <p>
+                                    The game concept follows that of Bookworm Adventures, where the player embodies a
+                                    worm that loves books, and fights through a series of opponents through turn-based combat.
+                                    Damage is dealt to an enemy when the player successfully forms a word from the given set of
+                                    letters inside the 4x4 grid in the middle of the screen. Common words deal less damage, while
+                                    longer or more complex words have a chance to deal critical or heavy damage. The enemy deals
+                                    damage through random status-based attacks. The player may also be given an array of items that
+                                    can strengthen, heal, and fortify their &ldquo;bookworm&rdquo;.
+                                </p>
+                                <div class="tech-inline">
+                                    <span class="meta-label">Technologies Used:</span>
+                                    <ul class="tech-tags">
+                                        <li>C#</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/AlienAuthor2054/Ming-Ming-and-the-Three-Pages.git" class="btn-link" target="_blank" rel="noopener noreferrer">
+                                    View Project &#8599;
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="experience" class="band">
+                    <div class="band-header">
+                        <div>
+                            <span class="section-tag">05 // RECORD</span>
+                            <h2>Experience and Achievements</h2>
+                        </div>
+                    </div>
+
+                    <div class="split-spec-grid">
+                        <div class="ledger-block">
+                            <h3>Academic Achievements</h3>
+                            <ul class="ledger-list">
+                                <li>Consistent Academic Awardee</li>
+                                <li>Dean's List Awardee</li>
+                                <li>President's List Awardee</li>
+                            </ul>
+                        </div>
+
+                        <div class="ledger-block">
+                            <h3>Organizations</h3>
+                            <ul class="ledger-list">
+                                <li>Member - Junior Philippine Computer Society</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="certifications" class="band">
+                    <div class="band-header">
+                        <div>
+                            <span class="section-tag">06 // CREDENTIALS</span>
+                            <h2>Certifications and Training</h2>
+                        </div>
+                    </div>
+
+                    <div class="cert-grid">
+                        <article class="cert-plate">
+                            <div class="cert-top">
+                                <span class="cert-year">2025</span>
+                                <span class="cert-issuer">Issued by: Google (Coursera)</span>
+                            </div>
+                            <h3>Google AI Essentials Specialization</h3>
+                            <a href="https://www.coursera.org/account/accomplishments/specialization/6LM5B71344PV" class="text-action" target="_blank" rel="noopener noreferrer">
+                                View Certificate &#8599;
+                            </a>
+                        </article>
+
+                        <article class="cert-plate">
+                            <div class="cert-top">
+                                <span class="cert-year">2026</span>
+                                <span class="cert-issuer">Issued by: Codio (Coursera)</span>
+                            </div>
+                            <h3>C++: Data Structures and Algorithms Specialization</h3>
+                            <a href="https://www.coursera.org/account/accomplishments/specialization/OMFFHCXF93B2" class="text-action" target="_blank" rel="noopener noreferrer">
+                                View Certificate &#8599;
+                            </a>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="contact" class="band contact-band">
+                    <div class="band-header">
+                        <div>
+                            <span class="section-tag">07 // CONNECT</span>
+                            <h2>Contact Me</h2>
+                        </div>
+                    </div>
+
+                    <div class="contact-panels">
+                        <a href="mailto:2025kcmramos@live.mcl.edu.ph" class="contact-panel">
+                            <span class="meta-label">Email</span>
+                            <span class="contact-value">2025kcmramos@live.mcl.edu.ph</span>
+                            <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+                        </a>
+
+                        <a href="https://github.com/kcmramos" class="contact-panel" target="_blank" rel="noopener noreferrer">
+                            <span class="meta-label">GitHub</span>
+                            <span class="contact-value">Visit My GitHub</span>
